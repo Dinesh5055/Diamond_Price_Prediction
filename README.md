@@ -1,4 +1,4 @@
-**# Diamond Price Prediction using Machine Learning**
+** Diamond Price Prediction using Machine Learning**
 
 ## Overview
 This project focuses on analyzing diamond characteristics and building a machine learning model to predict diamond prices. It combines exploratory data analysis (EDA), feature engineering, and regression modeling to understand key price drivers and achieve accurate predictions.
